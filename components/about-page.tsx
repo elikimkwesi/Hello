@@ -61,25 +61,25 @@ export default function AboutPage() {
     {
       name: "Benedicta Frimpong",
       role: "Founder and Lead Executive",
-      image: "/Images/benedicta.jpeg",
+      image: "/Images/Bene.jpeg",
       bio: "Project Manager & Idea Prospect",
     },
     {
       name: "Emmanuella Acheampong",
       role: "Financial and Operations Manager",
-      image: "/placeholder.svg?height=400&width=400",
+      image: "/Images/ella.jpeg",
       bio: "Financial and Research Analyst",
     },
     {
       name: "Lois Akoto Baffour",
       role: "Business Development and Innovation manager",
-      image: "/placeholder.svg?height=400&width=400",
+      image: "/Images/loiss.jpeg",
       bio: "Risk management and Strategic Planning",
     },
     {
       name: "Vincent Monbo",
       role: "Head of IT",
-      image: "/placeholder.svg?height=400&width=400",
+      image: "/Images/vin.jpeg",
       bio: "Certified PMP with expertise in agile methodologies and team leadership.",
     },
   ]
