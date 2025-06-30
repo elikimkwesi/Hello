@@ -75,21 +75,21 @@ export default function Footer() {
               <Facebook className="h-5 w-5" />
             </Link>
             <Link
-              href="#"
+              href="https://x.com/fedge_info"
               className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-violet-600 hover:text-white transition-colors duration-300"
               aria-label="Twitter"
             >
               <Twitter className="h-5 w-5" />
             </Link>
             <Link
-              href="#"
+              href="https://www.instagram.com/p/DJgUgF9oBWk/"
               className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-violet-600 hover:text-white transition-colors duration-300"
               aria-label="Instagram"
             >
               <Instagram className="h-5 w-5" />
             </Link>
             <Link
-              href="#"
+              href="https://gh.linkedin.com/company/fedge-consult"
               className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-violet-600 hover:text-white transition-colors duration-300"
               aria-label="LinkedIn"
             >
